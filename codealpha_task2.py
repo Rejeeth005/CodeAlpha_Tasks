@@ -1,12 +1,4 @@
-# -*- coding: utf-8 -*-
-"""CodeAlpha Task2
 
-
-**Smart** FAQ Chatbot
-
-
-This is made with new Way using Gradio Library!
-"""
 
 !pip install -q gradio sentence-transformers scikit-learn pandas
 
