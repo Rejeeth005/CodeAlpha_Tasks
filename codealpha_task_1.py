@@ -1,8 +1,4 @@
-# -*- coding: utf-8 -*-
-"""CodeAlpha Task 1
 
-
-"""
 
 !pip install -q gradio deep-translator
 
